@@ -549,3 +549,13 @@ pre.code{margin:0;border:1px solid var(--line2);background:var(--ink);color:#D9D
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}
 }
+
+/* Open the app: the one mint action in the header */
+.ext.app{background:var(--mint);border-color:var(--mint);color:var(--ink);margin-left:-12px}
+.ext.app:hover{background:#5BF3CD;border-color:#5BF3CD}
+@media (max-width:1100px){.top .ext.app{display:inline-flex;margin-left:auto;padding:6px 12px;font-size:13.5px}.top .ext.app~.mbtn{margin-left:0}}
+.mext{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.mext .ext{margin:0}
+.sister .btn+.btn{margin-left:10px}
+@media (max-width:420px){.sister .btn+.btn{margin:10px 0 0}}
+@media (max-width:480px){.top .wrap{gap:10px}.mbtn{width:38px;padding:0;justify-content:center}.mbtn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.top .ext.app{padding:6px 11px}}
