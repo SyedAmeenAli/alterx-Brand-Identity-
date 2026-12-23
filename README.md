@@ -1,8 +1,8 @@
 # AlterX brand identity
 
-**Live:** https://alterx-brand-identity.vercel.app/ · Sister site: https://alterx-interface-v1-0.vercel.app/
+**Live:** https://alterx-brand-identity.vercel.app/ · Sister site: https://alterx-interface-v10.vercel.app/
 
-The public website for the AlterX brand kit: how the brand looks and how to use it, with live tools and downloads. It covers the brand only. Components, app screens and bots are on the sister site, [AlterX Interface](https://alterx-interface-v1-0.vercel.app/).
+The public website for the AlterX brand kit: how the brand looks and how to use it, with live tools and downloads. It covers the brand only. Components, app screens and bots are on the sister site, [AlterX Interface](https://alterx-interface-v10.vercel.app/).
 
 | Page | URL | What is on it |
 | --- | --- | --- |
