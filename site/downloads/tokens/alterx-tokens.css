@@ -1,0 +1,83 @@
+/* AlterX brand tokens · v2.0 · December 2026 */
+:root {
+  --ax-ink: #090B0A;
+  --ax-paper: #F5F6F3;
+  --ax-mint: #35EFC0;
+  --ax-graphite: #171D19;
+  --ax-elevated: #2A302C;
+  --ax-mint-ink: #006747;
+  --ax-mid: #A5ADA8;
+  --ax-mist: #E6E9E7;
+  --ax-white: #FFFFFF;
+  --ax-black: #000000;
+
+  --ax-font-display: "Chillax", system-ui, sans-serif;
+  --ax-font-text: "Chillax", system-ui, sans-serif;
+  --ax-font-number: "Switzer", system-ui, sans-serif;
+  --ax-font-mono: "Azeret Mono", ui-monospace, monospace;
+
+  --ax-type-display: 500 240px/0.86 "Chillax";
+  --ax-type-heading-1: 500 96px/0.95 "Chillax";
+  --ax-type-heading-2: 500 34px/1.1 "Chillax";
+  --ax-type-lede: 400 32px/1.3 "Chillax";
+  --ax-type-body: 400 18px/1.6 "Chillax";
+  --ax-type-small: 400 15px/1.5 "Chillax";
+  --ax-type-figure-xl: 500 60px/1 "Switzer";
+  --ax-type-figure: 500 22px/1.2 "Switzer";
+  --ax-type-label: 500 11px/1.4 "Azeret Mono";
+  --ax-type-code: 400 13px/1.65 "Azeret Mono";
+
+  --ax-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ax-duration-fast: 200ms;
+  --ax-duration-base: 350ms;
+  --ax-duration-slow: 900ms;
+  --ax-duration-field: 1400ms;
+}
+
+:root, [data-theme="light"] {
+  --background-canvas: #F5F6F3;
+  --surface-base: #FFFFFF;
+  --surface-elevated: #FFFFFF;
+  --surface-hover: #E6E9E7;
+  --text-primary: #090B0A;
+  --text-secondary: #414846;
+  --text-muted: #58635D;
+  --border-subtle: #E6E9E7;
+  --border-strong: #58635D;
+  --border-focus: #006747;
+  --accent-ink: #006747;
+  --accent-fill: #35EFC0;
+  --accent-on: #090B0A;
+}
+
+[data-theme="dark"] {
+  --background-canvas: #090B0A;
+  --surface-base: #171D19;
+  --surface-elevated: #2A302C;
+  --surface-hover: #222824;
+  --text-primary: #F5F6F3;
+  --text-secondary: #E6E9E7;
+  --text-muted: #A5ADA8;
+  --border-subtle: #39413D;
+  --border-strong: #747E78;
+  --border-focus: #35EFC0;
+  --accent-ink: #35EFC0;
+  --accent-fill: #35EFC0;
+  --accent-on: #090B0A;
+}
+
+/* The AlterX app (dark) */
+.ax-app {
+  --app-background: #191919;
+  --app-panel: #1F1F1F;
+  --app-panel-2: #252525;
+  --app-panel-3: #2B2B2B;
+  --app-line: #303030;
+  --app-line-strong: #4A4A4A;
+  --app-shadow: #0C0C0C;
+  --app-ink: #F4F4F2;
+  --app-text: #C9C9C6;
+  --app-muted: #8A8A86;
+  --app-accent: #35EFC0;
+  --app-on-accent: #141414;
+}

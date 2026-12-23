@@ -1,0 +1,148 @@
+<!--{"title":"Logo","desc":"The AlterX logo: construction, the living mark, lockups, colour versions, clearspace, minimum size, a playground, misuse and the app icon.","scripts":["mark.js","logo.js"]}-->
+<header class="chap">
+  {{CHAP 1 logo}}
+  <div class="wrap chap-lede">
+    <p class="lede">A four-point star of glass. No two arms are the same length, so it always looks caught mid-move.</p>
+    <ul class="toc">
+      <li><a href="#construction"><span>01</span>Construction</a></li><li><a href="#living"><span>02</span>The living mark</a></li>
+      <li><a href="#lockups"><span>03</span>Lockups</a></li><li><a href="#versions"><span>04</span>Colour versions</a></li>
+      <li><a href="#clearspace"><span>05</span>Clearspace and size</a></li><li><a href="#playground"><span>06</span>Playground</a></li>
+      <li><a href="#misuse"><span>07</span>Misuse</a></li><li><a href="#app-icon"><span>08</span>App icon</a></li>
+    </ul>
+  </div>
+  <figure class="wrap chap-photo"><img src="/assets/photo/logo-cube.jpg" alt="Light through a glass vessel casting caustics on a white table" fetchpriority="high"><figcaption><span class="lab">Refracted light</span><span class="lab">Natural grade</span></figcaption></figure>
+</header>
+
+<section class="wrap sec" id="construction" aria-labelledby="h-cons">
+  <div class="sec-head"><span class="lab">01 · Construction</span><h2 id="h-cons">Construction</h2>
+    <p>Measured from the master artwork. Two axes cross off-centre; the arms run 141 to 179 units. Switch the layers on and off to see how it is built.</p></div>
+  <div class="cons stage-ink" id="cons" data-l="geo">
+    <div class="tools"><div class="seg" id="consT" data-multi role="group" aria-label="Construction layers"><button data-v="geo" aria-pressed="true">Geometry</button><button data-v="grid" aria-pressed="false">Grid</button><button data-v="clear" aria-pressed="false">Clearspace</button></div></div>
+    <div class="stage"><div class="art"><img src="/assets/img/mark.png" alt="The AlterX mark with its construction lines">
+      <svg class="ov" viewBox="-67.8 -55.6 474.6 389.2" aria-hidden="true">
+        <g class="grd" id="grd"></g>
+        <g class="clr"><rect x="-34.75" y="-34.75" width="408.5" height="347.5"/><text x="-30" y="-40">1u CLEAR ON EVERY SIDE</text><text x="300" y="330">1u = ARM WAIST</text></g>
+        <g class="geo">
+          <line x1="232" y1="-40" x2="137" y2="318"/><line x1="-50" y1="160" x2="389" y2="177"/>
+          <circle cx="178" cy="139" r="179" stroke-dasharray="3 5"/><circle cx="178" cy="139" r="38"/>
+          <circle class="tip" cx="221" cy="1" r="3.5"/><circle class="tip" cx="338" cy="175" r="3.5"/><circle class="tip" cx="148" cy="277" r="3.5"/><circle class="tip" cx="1" cy="162" r="3.5"/><circle class="tip" cx="178" cy="139" r="2.5"/>
+          <text x="238" y="-28">AXIS A · 14.8° LEAN</text><text x="300" y="196">AXIS B · 2.2°</text>
+          <text x="230" y="14">144</text><text x="342" y="166">164</text><text x="156" y="292">141</text><text x="-38" y="152">179</text><text x="186" y="128">CORE R 38</text>
+        </g>
+      </svg></div></div>
+  </div>
+  <div class="facts" style="margin-top:28px">
+    <div><b>4</b><span>arms, none equal: 141, 144, 164, 179 units</span></div>
+    <div><b>14.8°</b><span>lean of the main axis</span></div>
+    <div><b>1.22:1</b><span>mark width to height (339 × 278)</span></div>
+    <div><b>38</b><span>units, the radius of the core</span></div>
+  </div>
+</section>
+
+<section class="wrap sec" id="living" aria-labelledby="h-living">
+  <div class="sec-head"><span class="lab">02 · The living mark</span><h2 id="h-living">The living mark</h2>
+    <p>On screen the mark behaves like glass under a hand. It leans toward the pointer, the nearest arm reaches for it and the far side draws in. Press to squash it; let go and a ripple runs through.</p></div>
+  <div class="living">
+    <div class="lstage stage-ink" id="lstage"><img src="/assets/photo/sea.jpg" alt=""><canvas id="lmark" aria-label="Interactive AlterX mark. Point, press and release."></canvas><span class="cur" id="lcur"></span>
+      <div class="tags" aria-hidden="true"><i id="tg0" class="on">Idle · breathe</i><i id="tg1">Hover · reach</i><i id="tg2">Press · squash</i><i id="tg3">Release · ripple</i></div>
+      <button class="btn go demo" id="demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg>Play demo</button></div>
+    <div class="panel ctl">
+      <span class="lab">Tune it</span>
+      <label>Reach<output id="oReach">0.26</output><input type="range" id="sReach" min="0" max=".5" step=".01" value=".26"></label>
+      <label>Follow<output id="oFollow">0.20</output><input type="range" id="sFollow" min="0" max=".45" step=".01" value=".2"></label>
+      <label>Squash on press<output id="oSquash">0.84</output><input type="range" id="sSquash" min=".6" max="1" step=".01" value=".84"></label>
+      <label>Spring stiffness<output id="oSpring">170</output><input type="range" id="sSpring" min="60" max="320" step="5" value="170"></label>
+      <label>Light split<output id="oChroma">1.0</output><input type="range" id="sChroma" min="0" max="2.5" step=".1" value="1"></label>
+      <div class="row"><button class="btn sm" id="lReset">Reset to spec</button></div>
+      <table class="spec"><tr><td>Hover scale</td><td>1.10</td></tr><tr><td>Follow</td><td>20%, max 22% of stage</td></tr><tr><td>Reach radius</td><td>0.55 × mark height</td></tr><tr><td>Lean</td><td>with pointer speed, max 18°</td></tr><tr><td>Ripple</td><td>15 rad/s, decays in 0.43 s</td></tr><tr><td>Idle breath</td><td>±1.8%, 4.5 s cycle</td></tr></table>
+    </div>
+  </div>
+  <p class="note">Use the living mark on dark surfaces only: hero areas, splash screens, the reel. Everywhere else the mark is still. With reduced motion turned on, it stays still.</p>
+</section>
+
+<section class="wrap sec" id="lockups" aria-labelledby="h-lockups">
+  <div class="sec-head"><span class="lab">03 · Lockups</span><h2 id="h-lockups">Lockups</h2>
+    <p>Three arrangements, all from the same master artwork at the same scale. Horizontal is the default. Stacked is for square and tall spaces. The mark alone is for small spaces and places where the name is already said.</p></div>
+  <div class="lockups">
+    <figure class="lk h"><div class="b"><img src="/assets/logo/alterx-lockup-glass.png" alt="AlterX horizontal lockup"></div><figcaption><span>Horizontal</span><span>Default</span></figcaption></figure>
+    <figure class="lk"><div class="b"><img src="/assets/logo/alterx-stacked-glass.png" alt="AlterX stacked lockup" style="max-height:82%"></div><figcaption><span>Stacked</span><span>Square, tall</span></figcaption></figure>
+    <figure class="lk"><div class="b"><img src="/assets/logo/alterx-mark-glass.png" alt="AlterX mark" style="max-height:64%"></div><figcaption><span>Mark only</span><span>Small, repeat</span></figcaption></figure>
+  </div>
+  <div class="g2" style="margin-top:16px">
+    <div class="panel"><span class="lab">Horizontal</span><p style="margin:10px 0 0">Mark, then a gap of 50 units, then the wordmark, centred on the mark's height. The wordmark is 527 units wide, 1.55 times the mark.</p></div>
+    <div class="panel"><span class="lab">Stacked</span><p style="margin:10px 0 0">The same two pieces at the same scale, centred, with the same 50-unit gap. Never change the ratio between mark and wordmark.</p></div>
+  </div>
+</section>
+
+<section class="wrap sec" id="versions" aria-labelledby="h-versions">
+  <div class="sec-head"><span class="lab">04 · Colour versions</span><h2 id="h-versions">On ink, paper, mint and photo</h2>
+    <p>Glass on ink is the hero. Flat black and flat white are the working versions for print, light surfaces and anywhere glass will not reproduce. The logo is never any other colour.</p></div>
+  <div class="vers">
+    <figure class="ver"><div class="b" style="background:#090B0A"><img class="l" src="/assets/logo/alterx-stacked-glass.png" alt="Glass logo on Ink"></div><figcaption><span>On Ink</span><span>Glass</span></figcaption></figure>
+    <figure class="ver"><div class="b paper" style="background:#F5F6F3"><img class="l" src="/assets/logo/alterx-stacked-black.png" alt="Flat black logo on Paper"></div><figcaption><span>On Paper</span><span>Flat black</span></figcaption></figure>
+    <figure class="ver"><div class="b" style="background:#35EFC0"><img class="l" src="/assets/logo/alterx-stacked-black.png" alt="Flat black logo on Mint"></div><figcaption><span>On Mint</span><span>Flat black</span></figcaption></figure>
+    <figure class="ver"><div class="b"><img class="p" src="/assets/photo/dl-wave.jpg" alt=""><img class="l" src="/assets/logo/alterx-stacked-glass.png" alt="Glass logo on a dark photo"></div><figcaption><span>On photo</span><span>Glass, dark photos</span></figcaption></figure>
+  </div>
+  <p class="note">On mint the logo is always flat black: glass would disappear into it. Mint backgrounds are for campaigns only, never for a whole product surface.</p>
+</section>
+
+<section class="wrap sec" id="clearspace" aria-labelledby="h-clear">
+  <div class="sec-head"><span class="lab">05 · Clearspace and size</span><h2 id="h-clear">Clearspace and minimum size</h2>
+    <p>Keep 1u clear on every side, where 1u is the width of an arm at its waist (about 35 units on the master). Never go smaller than the sizes below.</p></div>
+  <div class="g2">
+    <div class="clear-box stage-ink"><div class="box"><img src="/assets/logo/alterx-lockup-glass.png" alt="Lockup inside its clearspace"><span class="u" style="left:8px;top:6px">1u</span><span class="u" style="right:8px;bottom:6px">1u</span><span class="u" style="left:8px;bottom:6px">1u</span><span class="u" style="right:8px;top:6px">1u</span></div></div>
+    <div class="panel" style="display:flex;flex-direction:column;gap:28px;align-self:start">
+      <div class="mins">
+        <div><div class="t" style="padding:12px"><img src="/assets/logo/alterx-lockup-glass.png" alt="" style="width:120px"></div><span class="lab">Lockup · 120 px · 30 mm</span></div>
+        <div><div class="t" style="padding:8px"><img src="/assets/logo/alterx-mark-glass.png" alt="" style="width:24px"></div><span class="lab">Mark · 24 px · 6 mm</span></div>
+        <div><div class="t" style="padding:4px"><img src="/assets/favicon.png" alt="" style="width:16px"></div><span class="lab">Favicon · 16 px</span></div>
+      </div>
+      <p class="muted" style="margin:0;font-size:16px">Below 24 px the glass turns to mush. Use the flat white mark on ink there, or the favicon, which puts the mark on ink.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec" id="playground" aria-labelledby="h-pg">
+  <div class="sec-head"><span class="lab">06 · Playground</span><h2 id="h-pg">Playground</h2>
+    <p>Try the logo at any size, on any colour or brand photo, before you ship. The checks below tell you when something breaks a rule.</p></div>
+  <div class="pg">
+    <div class="pgs" id="pgs"><img class="bg" id="pgBg" alt=""><img class="lock" id="pgL" src="/assets/logo/alterx-lockup-glass.png" alt="AlterX logo preview"><span class="read" id="pgRead">Lockup · 360 px</span></div>
+    <div class="panel ctl">
+      <span class="lab">Logo</span>
+      <div class="seg" id="pgKind" role="group" aria-label="Arrangement"><button data-v="lockup" aria-pressed="true">Horizontal</button><button data-v="stacked" aria-pressed="false">Stacked</button><button data-v="mark" aria-pressed="false">Mark</button></div>
+      <div class="seg" id="pgVer" role="group" aria-label="Version"><button data-v="auto" aria-pressed="true">Auto</button><button data-v="glass" aria-pressed="false">Glass</button><button data-v="black" aria-pressed="false">Black</button><button data-v="white" aria-pressed="false">White</button></div>
+      <label>Width<output id="oSize">360 px</output><input type="range" id="sSize" min="16" max="640" value="360"></label>
+      <span class="lab">Background</span>
+      <div class="sws" id="pgS"></div>
+      <div class="thumbs" id="pgT"></div>
+      <div class="row"><label class="btn sm" style="position:relative;overflow:hidden">Your own image<input type="file" id="pgF" accept="image/*" style="position:absolute;inset:0;opacity:0;cursor:pointer"></label><label class="btn sm" style="position:relative;gap:10px">Any colour<input type="color" id="pgC" value="#1F6B52" style="width:22px;height:22px;border:0;padding:0;background:none;cursor:pointer"></label></div>
+      <div id="pgChecks" style="display:grid;gap:6px"></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec" id="misuse" aria-labelledby="h-mis">
+  <div class="sec-head"><span class="lab">07 · Misuse</span><h2 id="h-mis">Misuse</h2>
+    <p>The mark is already off-balance on purpose. Do not push it further. Each tile below is crossed out because it breaks one rule.</p></div>
+  <div class="mis" id="mis"></div>
+</section>
+
+<section class="wrap sec" id="app-icon" aria-labelledby="h-app">
+  <div class="sec-head"><span class="lab">08 · App icon</span><h2 id="h-app">App icon</h2>
+    <p>The app icon is the mark alone on the app's background, #191919, at 62% of the tile width. The platform applies the corner mask; supply a square.</p></div>
+  <div class="icons">
+    <div class="panel" style="display:flex;flex-direction:column;justify-content:space-between;gap:32px">
+      <div class="icon-set">
+        <figure><div class="appicon" style="width:clamp(96px,12vw,160px);aspect-ratio:1"><img src="/assets/img/app-mark.png" alt="AlterX app icon"></div><span class="lab">1024 px master</span></figure>
+        <figure><div class="appicon" style="width:76px;aspect-ratio:1"><img src="/assets/img/app-mark.png" alt=""></div><span class="lab">Home · 60 pt</span></figure>
+        <figure><div class="appicon" style="width:40px;aspect-ratio:1"><img src="/assets/img/app-mark.png" alt=""></div><span class="lab">Spotlight · 40</span></figure>
+        <figure><div class="appicon" style="width:29px;aspect-ratio:1"><img src="/assets/img/app-mark.png" alt=""></div><span class="lab">29</span></figure>
+      </div>
+      <table class="spec"><tr><td>Tile</td><td>#191919, square</td></tr><tr><td>Mark width</td><td>62% of the tile</td></tr><tr><td>Corner radius (preview)</td><td>22.5%</td></tr><tr><td>Favicon</td><td>mark on #090B0A, 64 px</td></tr></table>
+    </div>
+    <div class="phone" aria-label="The app icon on a home screen">
+      <div class="app"><i></i>Notes</div><div class="app"><i></i>Mail</div><div class="app"><div class="appicon"><img src="/assets/img/app-mark.png" alt=""></div>AlterX</div><div class="app"><i></i>Files</div>
+      <div class="app"><i></i>Maps</div><div class="app"><i></i>Music</div><div class="app"><i></i>Clock</div><div class="app"><i></i>Photos</div>
+    </div>
+  </div>
+</section>

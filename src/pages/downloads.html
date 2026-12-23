@@ -1,0 +1,62 @@
+<!--{"title":"Downloads","desc":"Download the AlterX brand kit: logo files, colour tokens as CSS, JSON and Tailwind, fonts and licences, photography and the brand reel.","scripts":["downloads.js"]}-->
+<header class="chap">
+  {{CHAP 7 downloads}}
+  <div class="wrap chap-lede">
+    <p class="lede">Everything a designer, developer or agency needs to work with AlterX, in one file or one at a time.</p>
+    <ul class="toc">
+      <li><a href="#kit"><span>01</span>The full kit</a></li><li><a href="#logos"><span>02</span>Logo files</a></li>
+      <li><a href="#tokens"><span>03</span>Tokens</a></li><li><a href="#fonts"><span>04</span>Fonts</a></li>
+      <li><a href="#photos"><span>05</span>Photography</a></li><li><a href="#reel-file"><span>06</span>Brand reel</a></li>
+    </ul>
+  </div>
+  <figure class="wrap chap-photo"><img src="/assets/photo/product-edge.jpg" alt="The curved edge of a glass pane catching a line of light" fetchpriority="high"><figcaption><span class="lab">Glass edge</span><span class="lab">Ink grade</span></figcaption></figure>
+</header>
+
+<section class="wrap sec" id="kit" aria-labelledby="h-kit">
+  <div class="kit">
+    <div><span class="lab">01 · The full kit</span><h2 id="h-kit">AlterX brand kit</h2><p style="margin:0;max-width:44ch">Logo files, tokens, photography and the reel in one zip, with a README. {{VERSION}}.</p></div>
+    <div><a class="btn go" href="/downloads/alterx-brand-kit.zip" download style="margin-bottom:24px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Download the kit · <span id="kitSize">9.1 MB</span></a>
+      <div class="facts" id="kitFacts"></div></div>
+  </div>
+</section>
+
+<section class="wrap sec" id="logos" aria-labelledby="h-logos">
+  <div class="sec-head"><span class="lab">02 · Logo files</span><h2 id="h-logos">Logo files</h2>
+    <p>PNG with transparency, cut from the master artwork. Glass is the hero version; flat black and flat white are the working versions. There is no vector master yet, so there are no SVG files: tracing the glass would change it.</p></div>
+  <div class="files" id="logoFiles"></div>
+</section>
+
+<section class="wrap sec" id="tokens" aria-labelledby="h-tok">
+  <div class="sec-head"><span class="lab">03 · Tokens</span><h2 id="h-tok">Tokens</h2>
+    <p>Colour, type and motion as CSS variables, JSON and a Tailwind preset. All three are generated from one source, so they always agree.</p></div>
+  <div class="tokfiles">
+    <div class="list" id="tokList" role="group" aria-label="Token format">
+      <button data-v="css" aria-pressed="true">CSS variables<span>alterx-tokens.css</span></button>
+      <button data-v="json" aria-pressed="false">JSON<span>alterx-tokens.json</span></button>
+      <button data-v="tailwind" aria-pressed="false">Tailwind preset<span>alterx.tailwind.js</span></button>
+    </div>
+    <div><pre class="code" id="tokOut" tabindex="0" aria-label="Token file contents"></pre>
+      <div class="row" style="margin-top:12px"><button class="btn sm" id="tokCopy">Copy</button><a class="btn sm" id="tokDl" href="/downloads/tokens/alterx-tokens.css" download>Download file</a></div></div>
+  </div>
+</section>
+
+<section class="wrap sec" id="fonts" aria-labelledby="h-fonts">
+  <div class="sec-head"><span class="lab">04 · Fonts</span><h2 id="h-fonts">Fonts</h2>
+    <p>All three are free. Download them from the source, under their own licences; they are not in the zip.</p></div>
+  <div class="fonts" id="fontList"></div>
+</section>
+
+<section class="wrap sec" id="photos" aria-labelledby="h-ph">
+  <div class="sec-head"><span class="lab">05 · Photography</span><h2 id="h-ph">Photography</h2>
+    <p>Graded originals at 1800 px wide (grades at 900 px). Photos from Unsplash, used under the Unsplash License and graded for AlterX.</p></div>
+  <div class="photos" id="photoList"></div>
+  <div class="sub"><h3>Credits</h3><span class="lab">Unsplash</span></div>
+  <ul class="cred" id="cred"></ul>
+</section>
+
+<section class="wrap sec" id="reel-file" aria-labelledby="h-rf">
+  <div class="sec-head"><span class="lab">06 · Brand reel</span><h2 id="h-rf">Brand reel</h2>
+    <p>MP4, H.264, 1080 × 1920, 24 seconds, silent.</p></div>
+  <div class="files"><div class="file"><div class="pv" style="background:#090B0A"><img class="ph" src="/assets/img/reel-poster.jpg" alt="" loading="lazy"></div>
+    <div class="meta"><b>AlterX brand reel</b><span>MP4 · 3.1 MB</span></div><div class="row"><a class="btn sm" href="/assets/video/AlterX-brand-reel.mp4" download>Download</a><a class="btn sm" href="/applications/#reel">Watch</a></div></div></div>
+</section>

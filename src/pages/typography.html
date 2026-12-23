@@ -1,0 +1,111 @@
+<!--{"title":"Typography","desc":"AlterX typography: Chillax for headings and reading, Switzer for numbers, Azeret Mono for small labels. Specimens, a live tester, the type scale and pairing rules.","scripts":["type.js"]}-->
+<header class="chap">
+  {{CHAP 3 typography}}
+  <div class="wrap chap-lede">
+    <p class="lede">Chillax for what we say, Switzer for what we count, Azeret Mono for what we label.</p>
+    <ul class="toc">
+      <li><a href="#typefaces"><span>01</span>Typefaces</a></li><li><a href="#tester"><span>02</span>Tester</a></li>
+      <li><a href="#scale"><span>03</span>Scale</a></li><li><a href="#pairing"><span>04</span>Pairing rules</a></li>
+      <li><a href="#numbers"><span>05</span>Numbers in Switzer</a></li>
+    </ul>
+  </div>
+  <figure class="wrap chap-photo"><img src="/assets/photo/type-vase.jpg" alt="A glass vase on a white table with the shadow of a hand" fetchpriority="high"><figcaption><span class="lab">Vase and hand shadow</span><span class="lab">Mist grade</span></figcaption></figure>
+</header>
+
+<section class="wrap sec" id="typefaces" aria-labelledby="h-tf">
+  <div class="sec-head"><span class="lab">01 · Typefaces</span><h2 id="h-tf">Three typefaces</h2>
+    <p>Each face has one job. No other fonts, no cursive, no other display faces. If a face cannot load, the fallback is the system sans, never a substitute display font.</p></div>
+
+  <div class="face">
+    <div><div class="aa" style="font-family:Chillax;font-weight:500">Aa</div></div>
+    <div>
+      <span class="lab">Chillax · headings and reading</span>
+      <p class="chars" style="font-family:Chillax;margin-top:14px">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>&amp;?!.,:;()“”’</p>
+      <div class="wts">
+        <div style="font-family:Chillax;font-weight:300">Light 300<span>Large display only</span></div>
+        <div style="font-family:Chillax;font-weight:400">Regular 400<span>Reading, ledes</span></div>
+        <div style="font-family:Chillax;font-weight:500">Medium 500<span>Headings</span></div>
+        <div style="font-family:Chillax;font-weight:600">Semibold 600<span>Rare emphasis</span></div>
+      </div>
+      <div class="meta"><div><b>Tracking</b>−5.5% at display, −3% at headings, 0 in text</div><div><b>Source</b>Indian Type Foundry · Fontshare</div></div>
+    </div>
+  </div>
+
+  <div class="face">
+    <div><div class="aa num" style="font-family:Switzer;font-weight:500">01</div></div>
+    <div>
+      <span class="lab">Switzer · numbers</span>
+      <p class="chars" style="font-family:Switzer;font-variant-numeric:tabular-nums;margin-top:14px">0123456789<br>$ € £ % ° × ÷ + − = / : #<br>14.8° · 1.22:1 · 1,800 px · 24 s</p>
+      <div class="wts">
+        <div style="font-family:Switzer;font-weight:400;font-variant-numeric:tabular-nums">Regular 400 · 0123456789<span>Tables</span></div>
+        <div style="font-family:Switzer;font-weight:500;font-variant-numeric:tabular-nums">Medium 500 · 0123456789<span>Figures, stats</span></div>
+        <div style="font-family:Switzer;font-weight:600;font-variant-numeric:tabular-nums">Semibold 600 · 0123456789<span>Totals</span></div>
+      </div>
+      <div class="meta"><div><b>Figures</b>Tabular (font-variant-numeric: tabular-nums)</div><div><b>Source</b>Indian Type Foundry · Fontshare</div></div>
+    </div>
+  </div>
+
+  <div class="face">
+    <div><div class="aa" style="font-family:'Azeret Mono';font-weight:400;font-size:clamp(96px,13vw,200px)">Aa</div></div>
+    <div>
+      <span class="lab">Azeret Mono · small labels and code</span>
+      <p class="chars" style="font-family:'Azeret Mono';font-size:clamp(16px,1.7vw,22px);margin-top:14px">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 {}[]()&lt;&gt;/\|#@*</p>
+      <div class="wts">
+        <div style="font-family:'Azeret Mono';font-weight:500;font-size:clamp(13px,1.2vw,15px);letter-spacing:.08em;text-transform:uppercase">Chapter 03 · Typography<span>Label, 500, +8%</span></div>
+        <div style="font-family:'Azeret Mono';font-weight:400;font-size:clamp(13px,1.2vw,15px)">--ax-mint: #35EFC0;<span>Code, 400</span></div>
+      </div>
+      <div class="meta"><div><b>Size</b>10 to 13 px. Never for headings or reading.</div><div><b>Source</b>Displaay · Google Fonts</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec" id="tester" aria-labelledby="h-test">
+  <div class="sec-head"><span class="lab">02 · Tester</span><h2 id="h-test">Tester</h2>
+    <p>Type your own line and try faces, weights, sizes and tracking. The CSS for what you see is below it.</p></div>
+  <div class="tester">
+    <div class="tctl">
+      <div class="seg" id="tFace" role="group" aria-label="Typeface"><button data-v="Chillax" aria-pressed="true">Chillax</button><button data-v="Switzer" aria-pressed="false">Switzer</button><button data-v="Azeret Mono" aria-pressed="false">Azeret Mono</button></div>
+      <div class="seg" id="tW" role="group" aria-label="Weight"><button data-v="300" aria-pressed="false">300</button><button data-v="400" aria-pressed="false">400</button><button data-v="500" aria-pressed="true">500</button><button data-v="600" aria-pressed="false">600</button></div>
+      <label class="field">Size<output id="oTS">96 px</output><input type="range" id="tSize" min="12" max="200" value="96"></label>
+      <label class="field">Tracking<output id="oTT">−3%</output><input type="range" id="tTrack" min="-8" max="12" value="-3"></label>
+      <label class="field">Line height<output id="oTL">1.00</output><input type="range" id="tLine" min=".8" max="1.8" step=".05" value="1"></label>
+    </div>
+    <div class="out" id="tOut" contenteditable="true" spellcheck="false" role="textbox" aria-multiline="true" aria-label="Type to test the font">Every run, on the record.</div>
+    <div class="row" style="justify-content:space-between;margin-top:14px"><code class="muted" id="tCss"></code><div class="row"><button class="btn sm" id="tReset">Reset</button><button class="btn sm" id="tCopy">Copy CSS</button></div></div>
+  </div>
+</section>
+
+<section class="wrap sec" id="scale" aria-labelledby="h-sc">
+  <div class="sec-head"><span class="lab">03 · Scale</span><h2 id="h-sc">The scale</h2>
+    <p>Ten roles, each with a fixed face, weight, size, tracking and line height. Sizes are desktop and mobile in pixels; in between they scale with the viewport.</p></div>
+  <div id="scaleT"></div>
+</section>
+
+<section class="wrap sec" id="pairing" aria-labelledby="h-pair">
+  <div class="sec-head"><span class="lab">04 · Pairing rules</span><h2 id="h-pair">Pairing rules</h2>
+    <p>The three faces sit together on most pages. These are the rules that keep them from competing.</p></div>
+  <div class="rules">
+    <div class="rule"><div class="ex"><span class="lab">Chapter 04</span><div style="font:500 40px/1 Chillax;letter-spacing:-.04em;color:var(--fg)">Imagery</div></div><h4>Label above, heading below</h4><p>A mono label introduces a Chillax heading. Never the other way round, and never two labels in a row.</p></div>
+    <div class="rule"><div class="ex"><div style="font:500 64px/1 Switzer;letter-spacing:-.03em;color:var(--fg)">5%</div><div style="font:400 16px/1.4 Chillax">of a layout, at most, is mint</div></div><h4>Numbers in Switzer, words in Chillax</h4><p>A figure and its caption are two faces. Switzer for the number and unit, Chillax for the sentence.</p></div>
+    <div class="rule"><div class="ex"><div style="font:400 18px/1.6 Chillax;color:var(--fg)">Keep 1u clear on every side. Never go smaller than <span class="num" style="font-weight:500">24 px</span>.</div></div><h4>Numbers inside a sentence</h4><p>In running text, set the figure in Switzer at the same size. Units stay with the number.</p></div>
+    <div class="rule"><div class="ex"><div style="font:500 40px/1 Chillax;letter-spacing:-.04em;color:var(--fg)">Two weights</div><div style="font:400 16px/1.5 Chillax">Medium for headings, Regular for reading. That is all a page needs.</div></div><h4>Two weights per page</h4><p>500 and 400. Light 300 only at display sizes over 120 px; 600 only for a single total.</p></div>
+    <div class="rule"><div class="ex"><span class="lab">RGB 53 239 192</span><span class="lab">HSL 164 85% 57%</span></div><h4>Mono is small</h4><p>Azeret Mono stays between 10 and 13 px. It labels; it never speaks for the brand.</p></div>
+    <div class="rule"><div class="ex"><div style="font:500 28px/1.1 Chillax;letter-spacing:-.03em;color:var(--fg)">Sentence case, always.</div><div class="lab">Except mono labels, set in capitals</div></div><h4>Sentence case</h4><p>Headings and buttons in sentence case. Capitals only in mono labels, tracked +8%.</p></div>
+  </div>
+</section>
+
+<section class="wrap sec" id="numbers" aria-labelledby="h-num">
+  <div class="sec-head"><span class="lab">05 · Numbers in Switzer</span><h2 id="h-num">Numbers in Switzer</h2>
+    <p>Chillax's figures are drawn for headlines: round and proportional, so columns drift. Switzer's tabular figures line up, read faster at small sizes and keep tables still when values change.</p></div>
+  <div class="numdemo">
+    <div class="col"><span class="lab">Chillax figures · proportional</span>
+      <div class="fig" style="font-family:Chillax;font-weight:500"><div><span>Mark</span>339 × 278</div><div><span>Ratio</span>1.22:1</div><div><span>Lean</span>14.8°</div><div><span>Reel</span>24.0 s</div></div></div>
+    <div class="col"><span class="lab">Switzer figures · tabular</span>
+      <div class="fig num" style="font-weight:500"><div><span>Mark</span>339 × 278</div><div><span>Ratio</span>1.22:1</div><div><span>Lean</span>14.8°</div><div><span>Reel</span>24.0 s</div></div></div>
+  </div>
+  <div class="sub"><h3>A counter, both ways</h3><span class="lab">Watch the width</span></div>
+  <div class="numdemo">
+    <div class="col"><div class="fig" style="font-family:Chillax;font-weight:500;margin:6px 0 0"><div><span>Chillax</span><span id="cntA">0.00</span></div></div></div>
+    <div class="col"><div class="fig num" style="font-weight:500;margin:6px 0 0"><div><span>Switzer</span><span id="cntB">0.00</span></div></div></div>
+  </div>
+</section>

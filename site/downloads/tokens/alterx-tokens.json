@@ -1,0 +1,266 @@
+{
+  "name": "AlterX",
+  "version": "v2.0 \u00b7 December 2026",
+  "palette": {
+    "ink": {
+      "name": "Ink",
+      "hex": "#090B0A",
+      "usage": "Primary dark. Dark surfaces and all type on light."
+    },
+    "paper": {
+      "name": "Paper",
+      "hex": "#F5F6F3",
+      "usage": "Primary light. The page and all type on dark."
+    },
+    "mint": {
+      "name": "Mint",
+      "hex": "#35EFC0",
+      "usage": "The only accent. Your turn, links on dark, one highlight per view."
+    },
+    "graphite": {
+      "name": "Graphite",
+      "hex": "#171D19",
+      "usage": "Dark surfaces and cards on Ink."
+    },
+    "elevated": {
+      "name": "Elevated",
+      "hex": "#2A302C",
+      "usage": "Raised surfaces on dark."
+    },
+    "mint-ink": {
+      "name": "Mint ink",
+      "hex": "#006747",
+      "usage": "Mint on light: links and focus on Paper."
+    },
+    "mid": {
+      "name": "Mid",
+      "hex": "#A5ADA8",
+      "usage": "Secondary text on dark."
+    },
+    "mist": {
+      "name": "Mist",
+      "hex": "#E6E9E7",
+      "usage": "Borders and quiet fills on light."
+    },
+    "white": {
+      "name": "White",
+      "hex": "#FFFFFF",
+      "usage": "Cards on Paper."
+    },
+    "black": {
+      "name": "Black",
+      "hex": "#000000",
+      "usage": "Print only."
+    }
+  },
+  "proportion": {
+    "paper": 44,
+    "ink": 30,
+    "graphite": 12,
+    "mist": 9,
+    "mint": 5
+  },
+  "theme": {
+    "light": {
+      "background/canvas": "#F5F6F3",
+      "surface/base": "#FFFFFF",
+      "surface/elevated": "#FFFFFF",
+      "surface/hover": "#E6E9E7",
+      "text/primary": "#090B0A",
+      "text/secondary": "#414846",
+      "text/muted": "#58635D",
+      "border/subtle": "#E6E9E7",
+      "border/strong": "#58635D",
+      "border/focus": "#006747",
+      "accent/ink": "#006747",
+      "accent/fill": "#35EFC0",
+      "accent/on": "#090B0A"
+    },
+    "dark": {
+      "background/canvas": "#090B0A",
+      "surface/base": "#171D19",
+      "surface/elevated": "#2A302C",
+      "surface/hover": "#222824",
+      "text/primary": "#F5F6F3",
+      "text/secondary": "#E6E9E7",
+      "text/muted": "#A5ADA8",
+      "border/subtle": "#39413D",
+      "border/strong": "#747E78",
+      "border/focus": "#35EFC0",
+      "accent/ink": "#35EFC0",
+      "accent/fill": "#35EFC0",
+      "accent/on": "#090B0A"
+    }
+  },
+  "app": {
+    "background": "#191919",
+    "panel": "#1F1F1F",
+    "panel-2": "#252525",
+    "panel-3": "#2B2B2B",
+    "line": "#303030",
+    "line-strong": "#4A4A4A",
+    "shadow": "#0C0C0C",
+    "ink": "#F4F4F2",
+    "text": "#C9C9C6",
+    "muted": "#8A8A86",
+    "accent": "#35EFC0",
+    "on-accent": "#141414"
+  },
+  "type": {
+    "families": {
+      "display": "Chillax",
+      "text": "Chillax",
+      "number": "Switzer",
+      "mono": "Azeret Mono"
+    },
+    "scale": [
+      {
+        "role": "Display",
+        "family": "Chillax",
+        "weight": 500,
+        "size": {
+          "desktop": 240,
+          "mobile": 68
+        },
+        "tracking": "-5.5%",
+        "lineHeight": "0.86",
+        "use": "Chapter titles"
+      },
+      {
+        "role": "Heading 1",
+        "family": "Chillax",
+        "weight": 500,
+        "size": {
+          "desktop": 96,
+          "mobile": 40
+        },
+        "tracking": "-4.5%",
+        "lineHeight": "0.95",
+        "use": "Section titles"
+      },
+      {
+        "role": "Heading 2",
+        "family": "Chillax",
+        "weight": 500,
+        "size": {
+          "desktop": 34,
+          "mobile": 24
+        },
+        "tracking": "-3%",
+        "lineHeight": "1.1",
+        "use": "Sub-sections"
+      },
+      {
+        "role": "Lede",
+        "family": "Chillax",
+        "weight": 400,
+        "size": {
+          "desktop": 32,
+          "mobile": 22
+        },
+        "tracking": "-1.5%",
+        "lineHeight": "1.3",
+        "use": "Opening paragraph"
+      },
+      {
+        "role": "Body",
+        "family": "Chillax",
+        "weight": 400,
+        "size": {
+          "desktop": 18,
+          "mobile": 17
+        },
+        "tracking": "0",
+        "lineHeight": "1.6",
+        "use": "Reading"
+      },
+      {
+        "role": "Small",
+        "family": "Chillax",
+        "weight": 400,
+        "size": {
+          "desktop": 15,
+          "mobile": 15
+        },
+        "tracking": "0",
+        "lineHeight": "1.5",
+        "use": "Captions, notes"
+      },
+      {
+        "role": "Figure XL",
+        "family": "Switzer",
+        "weight": 500,
+        "size": {
+          "desktop": 60,
+          "mobile": 34
+        },
+        "tracking": "-3%",
+        "lineHeight": "1",
+        "use": "Key numbers"
+      },
+      {
+        "role": "Figure",
+        "family": "Switzer",
+        "weight": 500,
+        "size": {
+          "desktop": 22,
+          "mobile": 20
+        },
+        "tracking": "-1%",
+        "lineHeight": "1.2",
+        "use": "Numbers in text and tables"
+      },
+      {
+        "role": "Label",
+        "family": "Azeret Mono",
+        "weight": 500,
+        "size": {
+          "desktop": 11,
+          "mobile": 11
+        },
+        "tracking": "+8%",
+        "lineHeight": "1.4",
+        "use": "Small labels, uppercase"
+      },
+      {
+        "role": "Code",
+        "family": "Azeret Mono",
+        "weight": 400,
+        "size": {
+          "desktop": 13,
+          "mobile": 13
+        },
+        "tracking": "0",
+        "lineHeight": "1.65",
+        "use": "Code and values"
+      }
+    ]
+  },
+  "motion": {
+    "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+    "duration": {
+      "fast": "200ms",
+      "base": "350ms",
+      "slow": "900ms",
+      "field": "1400ms"
+    },
+    "mark": {
+      "spring": {
+        "stiffness": 170,
+        "damping": 15
+      },
+      "hoverScale": 1.1,
+      "pressScale": 0.84,
+      "follow": 0.2,
+      "reach": 0.26,
+      "ripple": {
+        "frequency": "15 rad/s",
+        "decay": "2.3 /s"
+      },
+      "breath": {
+        "amount": "1.8%",
+        "period": "4.5 s"
+      }
+    }
+  }
+}

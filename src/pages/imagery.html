@@ -1,0 +1,88 @@
+<!--{"title":"Imagery","desc":"AlterX imagery: ice, glass, stone and mist. Cold, physical, lit from one side. Four photo grades, the transmission field and do and don't.","scripts":["field.js","imagery.js"]}-->
+<header class="chap">
+  {{CHAP 4 imagery}}
+  <div class="wrap chap-lede">
+    <p class="lede">Real light through real glass and water. Shot, never rendered. One subject, a dark room, nothing else.</p>
+    <ul class="toc">
+      <li><a href="#principles"><span>01</span>Principles</a></li><li><a href="#grades"><span>02</span>Photo grades</a></li>
+      <li><a href="#field"><span>03</span>Transmission field</a></li><li><a href="#dodont"><span>04</span>Do and don't</a></li>
+    </ul>
+  </div>
+  <figure class="wrap chap-photo"><img src="/assets/photo/imagery-marbles.jpg" alt="Glass marbles on black, each holding a point of light" fetchpriority="high"><figcaption><span class="lab">Glass marbles</span><span class="lab">Ink grade</span></figcaption></figure>
+</header>
+
+<section class="wrap sec" id="principles" aria-labelledby="h-pr">
+  <div class="sec-head"><span class="lab">01 · Principles</span><h2 id="h-pr">Ice, glass, stone, mist</h2>
+    <p>Four materials, one kind of light. Every photo is cold, physical and lit from one side. If a picture could be a render, it is the wrong picture.</p></div>
+  <div class="mats">
+    <figure class="mat"><img src="/assets/photo/hero-ice.jpg" alt="Stacked ice cubes with swirling patterns, on black" loading="lazy"><h3>Ice</h3><p>Clear, cold, a little imperfect. Light trapped inside.</p></figure>
+    <figure class="mat"><img src="/assets/photo/product-edge.jpg" alt="The curved edge of a glass pane catching a line of light" loading="lazy"><h3>Glass</h3><p>Edges and refractions. The material the mark is made of.</p></figure>
+    <figure class="mat"><img src="/assets/photo/curve.jpg" alt="Curved glass casting shadows on a textured stone surface" loading="lazy"><h3>Stone</h3><p>Matte, textured ground for light to land on. Grey, never warm.</p></figure>
+    <figure class="mat"><img src="/assets/photo/sea.jpg" alt="Dark sea at night with light on the ripples" loading="lazy"><h3>Mist</h3><p>Water, haze and depth. Most of the frame falls away to dark.</p></figure>
+  </div>
+  <div class="quals">
+    <div><span class="lab">01</span><b>Cold</b><p>Neutral to cool white balance. No warm casts and no colour beyond the four grades.</p></div>
+    <div><span class="lab">02</span><b>Physical</b><p>Shot in camera: a real object, a real surface, a real lamp. Never a render, never a gradient.</p></div>
+    <div><span class="lab">03</span><b>Lit from one side</b><p>One light source, low and to the side. Hard shadows, room left for type.</p></div>
+  </div>
+</section>
+
+<section class="wrap sec" id="grades" aria-labelledby="h-gr">
+  <div class="sec-head"><span class="lab">02 · Photo grades</span><h2 id="h-gr">Photo grades</h2>
+    <p>Keep a photo natural, or grade it to Mist for light layouts, Ink for dark ones, Mint for campaigns only. Same photo, four ways.</p></div>
+  <div class="grades">
+    <figure><img src="/assets/photo/grade-natural.jpg" alt="Curved glass, natural grade" loading="lazy"><figcaption><span>Natural</span><span>Editorial</span></figcaption></figure>
+    <figure><img src="/assets/photo/grade-mist.jpg" alt="Curved glass, Mist grade" loading="lazy"><figcaption><span>Mist</span><span>Light layouts</span></figcaption></figure>
+    <figure><img src="/assets/photo/grade-ink.jpg" alt="Curved glass, Ink grade" loading="lazy"><figcaption><span>Ink</span><span>Dark layouts</span></figcaption></figure>
+    <figure><img src="/assets/photo/grade-mint.jpg" alt="Curved glass, Mint grade" loading="lazy"><figcaption><span>Mint</span><span>Campaign only</span></figcaption></figure>
+  </div>
+  <div class="sub"><h3>Compare</h3><div class="seg" id="gPick" role="group" aria-label="Grade to compare with natural"><button data-v="mist" aria-pressed="false">Mist</button><button data-v="ink" aria-pressed="true">Ink</button><button data-v="mint" aria-pressed="false">Mint</button></div></div>
+  <div class="cmp" id="cmp" style="--x:50%">
+    <img src="/assets/photo/grade-natural.jpg" alt="Natural grade">
+    <img class="top-img" id="cmpTop" src="/assets/photo/grade-ink.jpg" alt="Graded version">
+    <span class="bar"></span><span class="knob" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+    <span class="lb a">Natural</span><span class="lb b" id="cmpLb">Ink</span>
+    <input type="range" min="0" max="100" value="50" id="cmpR" aria-label="Move the divider between natural and graded">
+  </div>
+  <div class="tscroll" style="margin-top:28px"><table class="t"><thead><tr><th>Grade</th><th>Shadows</th><th>Highlights</th><th>Saturation</th><th>Use</th></tr></thead><tbody>
+    <tr><td>Natural</td><td>as shot</td><td>as shot</td><td>as shot, cool white balance</td><td>Editorial, documentation</td></tr>
+    <tr><td>Mist</td><td>lifted toward Mist <code>#E6E9E7</code></td><td>toward Paper <code>#F5F6F3</code></td><td>low</td><td>Light pages and print</td></tr>
+    <tr><td>Ink</td><td>toward Ink <code>#090B0A</code></td><td>cool, toward Mint</td><td>low</td><td>Dark pages, heroes, the reel</td></tr>
+    <tr><td>Mint</td><td>toward Mint ink <code>#006747</code></td><td>toward Mint <code>#35EFC0</code></td><td>two-tone</td><td>Campaigns only, one per set</td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="wrap sec" id="field" aria-labelledby="h-fl">
+  <div class="sec-head"><span class="lab">03 · Transmission field</span><h2 id="h-fl">Transmission field</h2>
+    <p>The brand's pattern. A photo is resampled into a grid of tiny four-point stars, the mark's silhouette; each star's size follows the light. Only the brightest light turns mint. Move over it and a lens pulls the light forward.</p></div>
+  <div class="flab">
+    <div class="fstage" id="fst"><img id="fImg" src="/assets/photo/hero-ice.jpg" alt=""><div class="lay" id="fLay"></div><canvas id="fCan" aria-label="Transmission field made from the selected photo. Move the pointer over it."></canvas></div>
+    <div class="panel ctl">
+      <span class="lab">Source photo</span><div class="thumbs" id="fT"></div>
+      <label>Density<output id="oCell">12 px</output><input type="range" id="sCell" min="6" max="26" value="12"></label>
+      <label>Mint threshold<output id="oMint">0.80</output><input type="range" id="sMint" min=".5" max="1" step=".01" value=".8"></label>
+      <label>Photo underneath<output id="oPh">0%</output><input type="range" id="sPh" min="0" max="1" step=".05" value="0"></label>
+      <div class="row"><button class="btn sm" id="fRe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v4h4"/></svg>Replay build</button><button class="btn sm" id="fSave">Save PNG</button></div>
+    </div>
+  </div>
+  <p class="note">Use the field as a background for one block per page, or alone on a social post. Keep the mint threshold at 0.75 or higher so mint stays rare.</p>
+</section>
+
+<section class="wrap sec" id="dodont" aria-labelledby="h-dd">
+  <div class="sec-head"><span class="lab">04 · Do and don't</span><h2 id="h-dd">Do and don't</h2>
+    <p>Four checks before a photo goes into a layout: real light, glass or water, one subject, mostly dark or mostly white.</p></div>
+  <div class="dd">
+    <div class="col"><span class="lab">Do</span><div class="items">
+      <figure><div class="im"><img src="/assets/photo/imagery-marbles-t.jpg" data-src="/assets/photo/imagery-marbles.jpg" alt="Glass marbles on black" loading="lazy"></div><figcaption>One material, one light<span>Marbles on black, lit from above left.</span></figcaption></figure>
+      <figure><div class="im"><img src="/assets/photo/type-vase-t.jpg" data-src="/assets/photo/type-vase.jpg" alt="A glass vase with a hand's shadow" loading="lazy"></div><figcaption>Room for type<span>Mostly white, one object, hard shadow.</span></figcaption></figure>
+      <figure><div class="im"><img src="/assets/photo/voice-face-t.jpg" data-src="/assets/photo/voice-face.jpg" alt="A face seen through a glass of water" loading="lazy"></div><figcaption>People through glass<span>If a person appears, light passes through something first.</span></figcaption></figure>
+      <figure><div class="im"><img src="/assets/photo/dl-wave-t.jpg" data-src="/assets/photo/dl-wave.jpg" alt="A dark wave rising" loading="lazy"></div><figcaption>Falls to dark<span>Most of the frame is near Ink.</span></figcaption></figure>
+    </div></div>
+    <div class="col"><span class="lab">Don't</span><div class="items">
+      <figure class="no"><div class="im"><img src="/assets/photo/hero-ice-t.jpg" data-src="/assets/photo/hero-ice.jpg" alt="Ice cubes cropped so tight the subject fills the frame" loading="lazy" style="transform:scale(2.4);transform-origin:40% 30%"></div><figcaption>Cropped too tight<span>Leave room around the subject and space for type.</span></figcaption></figure>
+      <figure class="no"><div class="im"><img src="/assets/photo/ooh-billboard-t.jpg" data-src="/assets/photo/ooh-billboard.jpg" alt="A busy street scene with buildings and trees" loading="lazy"></div><figcaption>Busy scenes<span>Many subjects, no clear light. Fine as a mock-up, never as imagery.</span></figcaption></figure>
+      <figure class="no"><div class="im"><img src="/assets/photo/imagery-marbles-t.jpg" data-src="/assets/photo/imagery-marbles.jpg" alt="Glass marbles recoloured purple and pink" loading="lazy" style="filter:hue-rotate(120deg) saturate(3)"></div><figcaption>Other colours<span>No colour beyond the four grades.</span></figcaption></figure>
+      <figure class="no"><div class="im"><img src="/assets/photo/sea-t.jpg" data-src="/assets/photo/sea.jpg" alt="Night sea washed out to flat grey" loading="lazy" style="filter:contrast(.35) brightness(1.6)"></div><figcaption>Flat light<span>No haze filters or washed-out contrast.</span></figcaption></figure>
+    </div></div>
+  </div>
+</section>
